@@ -1,0 +1,1 @@
+- UI: reloading stream queue page takes you to somewhere else
