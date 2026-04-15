@@ -1,0 +1,8 @@
+- configure Slippi Nintendont like this to be able to capture 480p / 59.94 FPS:
+  - Force Progressive: On
+  - Video: Force or Force (Deflicker)
+  - Videomode: NTSC
+- Shuttle outputs NTSC ***only*** (via composite at least)
+  - that means NTSC-capable CRTs are ***required*** unless you're fine with composite / 480i capture and use an A/V splitter between the Wii and Shuttle and set the output to PAL60 in Slippi Nintendont
+    - (if you go the A/V splitter route, you're not gaining anything from using a Shuttle vs. just using a different 480i capture card like a GV-USB2)
+- https://www.uwe-sieber.de/usbtreeview_e.html
