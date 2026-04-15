@@ -1,1 +1,2 @@
 - UI: reloading stream queue page takes you to somewhere else
+- UI: using Ctrl + F on https://start.gg/tournament/sapf-2/event/melee-singles/brackes/2251308/3263443 will eventually crash the page (i.e. likely JavaScript-related)
