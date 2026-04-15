@@ -5,4 +5,7 @@
 - Shuttle outputs NTSC ***only*** (via composite at least)
   - that means NTSC-capable CRTs are ***required*** unless you're fine with composite / 480i capture and use an A/V splitter between the Wii and Shuttle and set the output to PAL60 in Slippi Nintendont
     - (if you go the A/V splitter route, you're not gaining anything from using a Shuttle vs. just using a different 480i capture card like a GV-USB2)
-- https://www.uwe-sieber.de/usbtreeview_e.html
+- using more than like 1-2 Shuttles is a ***major*** PITA. avoid it if you can. we were unable to get 4 Shuttles working at once at SAPF 2.
+  - if you MUST do a 4x Shuttle setup, ideally you'd use 4 computers with their sole job being connecting to a single Shuttle and then outputting the feed with HDMI and using a PCIe 4x HDMI capture card on the fifth PC for streaming. this is obviously very expensive, tedious, and takes a lot of space, but it's a lot more stable and flexible than attempting to use multiple Shuttles on one computer.
+    - maybe it's possible to avoid having 4 computers for capturing and outputting the Shuttles if you can at least power them all (so that they output to the CRT) and then maybe you can use the Shuttle's HDMI outputs with a 4x PCIe capture card? i have not tested this yet, this is just an idea.
+  - if you seriously MUST use multiple Shuttles on one computer, at least make sure they're on separate USB controllers using this tool: https://www.uwe-sieber.de/usbtreeview_e.html
