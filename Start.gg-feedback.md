@@ -1,6 +1,6 @@
 - (Could not reproduce) UI: reloading stream queue page takes you to somewhere else
 - (Could not reproduce) UI: using Ctrl + F on https://start.gg/tournament/sapf-2/event/melee-singles/brackets/2251308/3263443 will eventually crash the page (might be an overwhelmed browser, might be able to be improved by using fewer DOM elements)
-- UI + API: assigning sets to the stream queue and/or station very often doesn't update the stream queue tab or the stream queue API response and is only fixed by removing from and re-adding the set to the stream queue again
+- UI + API: sets drop from the queue when changing their station (even though it still says its on the queue in the set dialog), workaround is to remove it from the queue add it again
   - https://github.com/user-attachments/assets/7647ea84-2ced-4c93-856c-61720989332e
   - https://github.com/FunctionDJ/Automeleec/issues/30
 - API: if the stream queue query allowed filtering by stations, Automeleec wouldn't run into a query complexity error as soon as it did with a prepared stream queue (however, it might still do that, and the real workaround might be the caching idea from github issue below)
