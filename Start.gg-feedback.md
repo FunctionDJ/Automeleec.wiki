@@ -7,4 +7,6 @@
   - https://github.com/FunctionDJ/Automeleec/issues/29
 - API: would be cool if startgg had structural data for a set's round info so it can be customized to produce short round identifierts like "WF", "LQ" etc., like "side" (winners/losers) + round number or "grand-finals" etc. as enum-likes. right now we need to do string logic on `fullRoundText` :/
   - https://smashgg-schema.netlify.app/reference/set.doc
+- API: documentation for nullable or possibly absent values (e.g. set.station, set.startedAt, setSlot.standing, participant.user, etc.)
+  - https://smashgg-schema.netlify.app/reference/set.doc
 - Developer Portal: "Error fetching schema" on https://developer.start.gg/explorer/
