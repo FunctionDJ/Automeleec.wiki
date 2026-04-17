@@ -1,5 +1,10 @@
 - (Could not reproduce) UI: reloading stream queue page takes you to somewhere else
-- (Could not reproduce) UI: using Ctrl + F on https://start.gg/tournament/sapf-2/event/melee-singles/brackes/2251308/3263443 will eventually crash the page (i.e. likely JavaScript-related)
+- (Could not reproduce) UI: using Ctrl + F on https://start.gg/tournament/sapf-2/event/melee-singles/brackes/2251308/3263443 will eventually crash the page (might be an overwhelmed browser, might be able to be improved by using fewer DOM elements)
 - UI + API: assigning sets to the stream queue and/or station very often doesn't update the stream queue tab or the stream queue API response and is only fixed by removing from and re-adding the set to the stream queue again
+  - https://github.com/user-attachments/assets/7647ea84-2ced-4c93-856c-61720989332e
 - API: if the stream queue query allowed filtering by stations, Automeleec wouldn't run into a query complexity error as soon as it did with a prepared stream queue (however, it might still do that, and the real workaround might be the caching idea from /issues)
-- API: would be cool if startgg had a cleaner way to get a set's round info that we can customize, like "side" (winners/losers) + round number or "grand-finals" etc. as enum-likes. right now we need to do string logic on `fullRoundText`, yikes.
+  - https://github.com/FunctionDJ/Automeleec/issues/30
+  - #30
+- API: would be cool if startgg had structural data for a set's round info so it can be customized to produce short round identifierts like "WF", "LQ" etc., like "side" (winners/losers) + round number or "grand-finals" etc. as enum-likes. right now we need to do string logic on `fullRoundText` :/
+  - https://smashgg-schema.netlify.app/reference/set.doc
+- Developer Portal: "Error fetching schema" on https://developer.start.gg/explorer/
