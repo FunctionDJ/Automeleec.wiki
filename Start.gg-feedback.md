@@ -3,7 +3,8 @@
 - UI + API: assigning sets to the stream queue and/or station very often doesn't update the stream queue tab or the stream queue API response and is only fixed by removing from and re-adding the set to the stream queue again
   - https://github.com/user-attachments/assets/7647ea84-2ced-4c93-856c-61720989332e
   - https://github.com/FunctionDJ/Automeleec/issues/30
-- API: if the stream queue query allowed filtering by stations, Automeleec wouldn't run into a query complexity error as soon as it did with a prepared stream queue (however, it might still do that, and the real workaround might be the caching idea from /issues)
+- API: if the stream queue query allowed filtering by stations, Automeleec wouldn't run into a query complexity error as soon as it did with a prepared stream queue (however, it might still do that, and the real workaround might be the caching idea from github issue below)
+  - https://github.com/FunctionDJ/Automeleec/issues/29
 - API: would be cool if startgg had structural data for a set's round info so it can be customized to produce short round identifierts like "WF", "LQ" etc., like "side" (winners/losers) + round number or "grand-finals" etc. as enum-likes. right now we need to do string logic on `fullRoundText` :/
   - https://smashgg-schema.netlify.app/reference/set.doc
 - Developer Portal: "Error fetching schema" on https://developer.start.gg/explorer/
