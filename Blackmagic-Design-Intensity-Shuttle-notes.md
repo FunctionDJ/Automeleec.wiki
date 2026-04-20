@@ -1,3 +1,5 @@
+- use original or otherwise high-quality USB high speed cables - ideally <= 1m length, Shuttles may misbehave otherwise
+- USB hubs are a no-go
 - configure Slippi Nintendont like this to be able to capture 480p / 59.94 FPS:
   - Force Progressive: On
   - Video: Force or Force (Deflicker)
